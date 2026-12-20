@@ -2,7 +2,7 @@
   "expo": {
     "name": "AIM Institute Akot",
     "slug": "aimacademy",
-    "version": "1.0.3",
+    "version": "1.0.7",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "aiminstitute",
@@ -19,7 +19,7 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.aiminstitute.student",
-      "versionCode": 4,
+      "versionCode": 7,
       "permissions": [
         "INTERNET",
         "VIBRATE"
